@@ -1,0 +1,13 @@
+tv
+refrigerator
+washing machine
+microwave
+laptop
+air conditioner
+fan
+speaker
+phone
+tablet
+printer
+router
+camera
